@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Alim &amp; Rina</title>
+  <meta name="description"
+    content="Undangan Pernikahan Alim Pranata Kusuma Jaya &amp; Satrina — Senin, 28 Desember 2026" />
+
+  <!-- Google Fonts: Editorial Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="is-locked">
+  <!-- Subtle Paper Grain Texture Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <!-- Ambient Gold Dust & Petal Particle Canvas -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+  <!-- Top Reading Progress Hairline -->
+  <div id="top-progress-bar" class="top-progress-bar" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. COVER GATE (SAMPUL PEMBUKA)
+       ========================================================= -->
+  <section id="cover-gate" class="cover-gate" aria-label="Sampul Undangan">
+    <div class="cover-bg">
+      <img id="cover-img" src="assets/Sampul1.jpg" alt="Nadia &amp; Keenan" />
+      <div class="cover-scrim"></div>
+    </div>
+
+    <div class="cover-content">
+      <div class="cover-top">
+        <span class="eyebrow">The Wedding Invitation</span>
+        <div class="monogram-badge" id="cover-monogram">N &amp; K</div>
+      </div>
+
+      <div class="cover-middle">
+        <h1 class="cover-names" id="cover-names">
+          Alim <span class="amp">&amp;</span> Rina
+        </h1>
+        <p class="cover-date" id="cover-date">Senin, 28 Desember 2026 &bull; Desa Bontomanai</p>
+      </div>
+
+      <div class="cover-bottom">
+        <div class="guest-card">
+          <span class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i</span>
+          <p class="guest-name" id="guest-name">Tamu Undangan</p>
+        </div>
+
+        <button id="open-invitation-btn" class="btn-primary btn-open" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            aria-hidden="true">
+            <path d="M4 6l8 6 8-6" />
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+          </svg>
+          <span>Buka Undangan</span>
+        </button>
+
+        <p class="cover-hint">Dilengkapi mode Auto-Scroll sinematik &amp; musik latar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN INVITATION FLOW
+       ========================================================= -->
+  <main id="invitation-main" class="invitation-main">
+
+    <!-- 2. HERO EDITORIAL SECTION -->
+    <section id="sec-hero" class="section hero-section" data-nav-label="Beranda">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="eyebrow">Save The Date</span>
+          <h2 class="hero-title" id="hero-names">
+            Alim <br />
+            <span class="amp-italic">&amp;</span> Rina
+          </h2>
+          <p class="hero-subtitle" id="hero-date-city">Senin, 28 Desember 2026 &mdash; Desa Bontomanai</p>
+
+          <!-- Live Countdown -->
+          <div class="countdown" id="countdown" aria-label="Hitung Mundur Hari Bahagia">
+            <div class="count-item">
+              <span class="count-num" id="cd-days">00</span>
+              <span class="count-label">Hari</span>
+            </div>
+            <div class="count-divider">:</div>
+            <div class="count-item">
+              <span class="count-num" id="cd-hours">00</span>
+              <span class="count-label">Jam</span>
+            </div>
+            <div class="count-divider">:</div>
+            <div class="count-item">
+              <span class="count-num" id="cd-mins">00</span>
+              <span class="count-label">Menit</span>
+            </div>
+            <div class="count-divider">:</div>
+            <div class="count-item">
+              <span class="count-num" id="cd-secs">00</span>
+              <span class="count-label">Detik</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#sec-events" class="btn-outline nav-link">Lihat Jadwal Acara</a>
+            <button id="hero-scroll-toggle" class="btn-ghost" type="button">
+              <span class="pulse-dot"></span>
+              <span id="hero-scroll-label">Auto-Scroll Aktif</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-frame reveal reveal-delay-1">
+          <div class="arch-photo">
+            <img id="hero-img" src="assets/Sampul1.jpg" alt="Potret Mempelai" />
+          </div>
+          <div class="arch-caption">
+            <span id="hero-hashtag">#AlimRinaForever</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Editorial Botanical Divider + Quote -->
+      <div class="container quote-block reveal">
+        <div class="botanical-divider" aria-hidden="true">
+          <svg width="44" height="22" viewBox="0 0 44 22" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M22 20V4" />
+            <path d="M22 14C17 14 14 10 14 6C18 6 22 9 22 14Z" />
+            <path d="M22 11C27 11 30 7 30 3C26 3 22 6 22 11Z" />
+            <path d="M4 18H16M28 18H40" stroke-opacity="0.45" />
+          </svg>
+        </div>
+        <p class="quote-arabic" id="quote-arabic" dir="rtl"></p>
+        <blockquote class="quote-text" id="quote-text"></blockquote>
+        <cite class="quote-source" id="quote-source"></cite>
+      </div>
+    </section>
+
+    <!-- 3. MEMPELAI (BRIDE & GROOM) -->
+    <section id="sec-couple" class="section couple-section" data-nav-label="Mempelai">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</span>
+          <h2 class="section-title">Mempelai Berbahagia</h2>
+          <p class="section-lead">
+            Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan
+            pernikahan putra-putri kami:
+          </p>
+        </header>
+
+        <div class="couple-grid">
+          <!-- Bride -->
+          <article class="person-card reveal">
+            <div class="person-photo-wrap">
+              <img id="bride-img" src="assets/Ilalang.JPG" alt="Mempelai Wanita" />
+            </div>
+            <div class="person-info">
+              <span class="person-role">The Groom</span>
+              <h3 class="person-nick" id="bride-nick">Alim</h3>
+              <p class="person-full" id="bride-full">Alim Pranata Kusuma Jaya</p>
+              <p class="person-parents">
+                <span id="bride-order">Putra Pertama dari</span><br />
+                <strong id="bride-parents">Bapak Burhan &amp; Ibu Jumriani</strong>
+              </p>
+              <a id="bride-ig" href="https://instagram.com" target="_blank" rel="noopener" class="social-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span id="bride-ig-text">@nadia.aruna</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="couple-ampersand reveal" aria-hidden="true">
+            <span>&amp;</span>
+          </div>
+
+          <!-- Groom -->
+          <article class="person-card reveal reveal-delay-1">
+            <div class="person-photo-wrap">
+              <img id="groom-img" src="assets/wedding-detail.jpg" alt="Mempelai Pria" />
+            </div>
+            <div class="person-info">
+              <span class="person-role">The Bride </span>
+              <h3 class="person-nick" id="groom-nick">Rina</h3>
+              <p class="person-full" id="groom-full">Satrina</p>
+              <p class="person-parents">
+                <span id="groom-order">Putri Ketiga dari</span><br />
+                <strong id="groom-parents">Bapak Sakir &amp; Ibu Nirwana</strong>
+              </p>
+              <a id="groom-ig" href="https://instagram.com" target="_blank" rel="noopener" class="social-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span id="groom-ig-text">@keenan.baskara</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KISAH CINTA (TIMELINE) -->
+    <section id="sec-story" class="section story-section" data-nav-label="Kisah">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Our Journey</span>
+          <h2 class="section-title">Cerita Perjalanan Kami</h2>
+        </header>
+
+        <div class="timeline" id="story-timeline">
+          <!-- Populated dynamically from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RANGKAIAN ACARA -->
+    <section id="sec-events" class="section events-section" data-nav-label="Acara">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Wedding Schedule</span>
+          <h2 class="section-title">Rangkaian Acara</h2>
+          <p class="section-lead">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i
+            berkenan hadir untuk memberikan doa restu.
+          </p>
+        </header>
+
+        <div class="events-grid" id="events-grid">
+          <!-- Populated dynamically from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALERI MOMEN -->
+    <section id="sec-gallery" class="section gallery-section" data-nav-label="Galeri">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Galeri Foto</h2>
+        </header>
+
+        <div class="gallery-carousel reveal" id="gallery-carousel" aria-roledescription="carousel"
+          aria-label="Galeri Kenangan">
+          <div class="carousel-stage">
+            <div class="carousel-track" id="gallery-track">
+              <!-- Populated dynamically from config.js -->
+            </div>
+
+            <div class="carousel-progress" aria-hidden="true">
+              <span class="carousel-progress-fill" id="carousel-progress-fill"></span>
+            </div>
+
+            <button class="carousel-nav carousel-prev" id="gallery-prev" type="button" aria-label="Foto sebelumnya">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button class="carousel-nav carousel-next" id="gallery-next" type="button" aria-label="Foto berikutnya">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="carousel-footer">
+            <span class="carousel-counter" id="gallery-counter">01 / 01</span>
+            <div class="carousel-dots" id="gallery-dots" role="tablist" aria-label="Pilih foto"></div>
+          </div>
+
+          <div class="carousel-thumbs" id="gallery-thumbs" aria-label="Miniatur galeri"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RSVP & BUKU UCAPAN -->
+    <section id="sec-rsvp" class="section rsvp-section" data-nav-label="RSVP">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Confirmation &amp; Wishes</span>
+          <h2 class="section-title">Konfirmasi Kehadiran &amp; Doa</h2>
+          <p class="section-lead">
+            Kehadiran dan doa restu Anda merupakan kado terindah bagi perjalanan baru kami.
+          </p>
+        </header>
+
+        <div class="rsvp-layout">
+          <!-- Form RSVP -->
+          <form id="rsvp-form" class="rsvp-card reveal">
+            <div class="form-group">
+              <label for="rsvp-name">Nama Lengkap</label>
+              <input type="text" id="rsvp-name" name="name" placeholder="Contoh: Raka Mahendra" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rsvp-attendance">Kehadiran</label>
+                <select id="rsvp-attendance" name="attendance" required>
+                  <option value="Hadir">InsyaAllah Hadir</option>
+                  <option value="Ragu">Masih Ragu</option>
+                  <option value="Tidak Hadir">Maaf, Tidak Dapat Hadir</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="rsvp-guests">Jumlah Tamu</label>
+                <select id="rsvp-guests" name="guests">
+                  <option value="1">1 Orang</option>
+                  <option value="2" selected>2 Orang</option>
+                  <option value="3">3 Orang</option>
+                  <option value="4">4 Orang</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-message">Ucapan &amp; Doa Restu</label>
+              <textarea id="rsvp-message" name="message" rows="4"
+                placeholder="Tuliskan doa dan harapan terbaik untuk kedua mempelai..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Kirim Konfirmasi &amp; Ucapan</button>
+          </form>
+
+          <!-- Live Wishes Feed -->
+          <div class="wishes-panel reveal reveal-delay-1">
+            <div class="wishes-header">
+              <h3>Ucapan Tamu</h3>
+              <span class="wishes-count" id="wishes-count">0 Ucapan</span>
+            </div>
+            <div class="wishes-list" id="wishes-list">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TANDA KASIH (WEDDING GIFT) -->
+    <section id="sec-gift" class="section gift-section" data-nav-label="Hadiah">
+      <div class="container container-narrow">
+        <header class="section-header reveal">
+          <span class="eyebrow">Wedding Gift</span>
+          <h2 class="section-title">Tanda Kasih</h2>
+          <p class="section-lead">
+            Doa restu Anda sangat berarti bagi kami. Namun jika Anda ingin memberikan tanda kasih
+            secara digital, dapat melalui rekening berikut:
+          </p>
+        </header>
+
+        <div class="gift-toggle-wrap reveal">
+          <button id="toggle-gift-btn" class="btn-outline" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              aria-hidden="true">
+              <polyline points="20 12 20 22 4 22 4 12" />
+              <rect x="2" y="7" width="20" height="5" />
+              <line x1="12" y1="22" x2="12" y2="7" />
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+            </svg>
+            <span>Tampilkan Nomor Rekening</span>
+          </button>
+        </div>
+
+        <div class="gift-cards" id="gift-cards" hidden>
+          <!-- Populated dynamically from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PENUTUP / FOOTER -->
+    <footer class="footer-section">
+      <div class="container footer-inner reveal">
+        <p class="footer-thanks">
+          Atas kehadiran dan doa restu Bapak/Ibu/Saudara/i, kami mengucapkan terima kasih yang sebesar-besarnya.
+        </p>
+        <div class="footer-monogram" id="footer-monogram">N &amp; K</div>
+        <h2 class="footer-names" id="footer-names">Nadia &amp; Keenan</h2>
+        <p class="footer-date" id="footer-date">14 Februari 2027</p>
+
+        <button id="back-to-top-btn" class="btn-ghost" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            aria-hidden="true">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
+          <span>Kembali ke Atas</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =========================================================
+       FLOATING AUTO-SCROLL & CONTROL DOCK
+       ========================================================= -->
+  <aside id="control-dock" class="control-dock" aria-label="Kontrol Auto-Scroll dan Navigasi" hidden>
+    <!-- Play / Pause Auto-Scroll with SVG Progress Ring -->
+    <button id="dock-scroll-btn" class="dock-btn dock-btn-primary" type="button" title="Putar / Jeda Auto-Scroll"
+      aria-pressed="false">
+      <svg class="progress-ring" width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+        <circle class="progress-ring-bg" cx="19" cy="19" r="16" />
+        <circle class="progress-ring-fill" id="scroll-progress-circle" cx="19" cy="19" r="16" />
+      </svg>
+      <span class="dock-icon" id="dock-play-icon">
+        <!-- Play / Pause icon injected via JS -->
+      </span>
+    </button>
+
+    <div class="dock-status">
+      <span class="dock-status-title" id="dock-status-title">Auto-Scroll</span>
+      <span class="dock-status-sub" id="dock-section-name">Beranda</span>
+    </div>
+
+    <div class="dock-divider"></div>
+
+    <!-- Speed Selector -->
+    <button id="dock-speed-btn" class="dock-pill" type="button" title="Ubah Kecepatan Scroll">
+      <span id="dock-speed-label">1x</span>
+    </button>
+
+    <!-- Music Toggle -->
+    <button id="dock-audio-btn" class="dock-btn" type="button" title="Putar / Hentikan Musik" aria-pressed="false">
+      <span id="audio-eq" class="audio-eq" aria-hidden="true" hidden>
+        <span></span><span></span><span></span>
+      </span>
+      <svg id="audio-icon-on" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.7" aria-hidden="true">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </svg>
+      <svg id="audio-icon-off" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="1.7" hidden aria-hidden="true">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+        <line x1="2" y1="2" x2="22" y2="22" />
+      </svg>
+    </button>
+
+    <!-- Quick Section Menu Toggle -->
+    <button id="dock-menu-btn" class="dock-btn" type="button" title="Navigasi Bagian" aria-expanded="false">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+        aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7" />
+        <line x1="4" y1="12" x2="20" y2="12" />
+        <line x1="4" y1="17" x2="20" y2="17" />
+      </svg>
+    </button>
+
+    <!-- Section Jump Popover -->
+    <nav id="dock-nav-popover" class="dock-nav-popover" hidden aria-label="Lompat ke Bagian">
+      <a href="#sec-hero" class="nav-link">Beranda</a>
+      <a href="#sec-couple" class="nav-link">Mempelai</a>
+      <a href="#sec-story" class="nav-link">Kisah Cinta</a>
+      <a href="#sec-events" class="nav-link">Rangkaian Acara</a>
+      <a href="#sec-gallery" class="nav-link">Galeri</a>
+      <a href="#sec-rsvp" class="nav-link">RSVP &amp; Ucapan</a>
+      <a href="#sec-gift" class="nav-link">Tanda Kasih</a>
+    </nav>
+  </aside>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pratinjau Foto">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
