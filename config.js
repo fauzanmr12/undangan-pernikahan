@@ -71,22 +71,22 @@ window.WEDDING_CONFIG = {
     musicUrl: "assets/Westlife - Beautiful in White.mpeg",
     musicVolume: 0.8,
     coverImage: "assets/Sampul1.jpg",
-    heroImage: "assets/Ilalang.JPG",
-    groomImage: "assets/The Bride.JPG ",
+    heroImage: "assets/Ilalang.jpg",
+    groomImage: "assets/The Bride.jpg ",
     brideImage: "assets/The Groom.jpeg",
     gallery: [
       {
-        src: "assets/Album1.JPG",
+        src: "assets/Album1.jpg",
         caption: "",
         span: "tall"
       },
       {
-        src: "assets/Album2.JPG",
+        src: "assets/Album2.jpg",
         caption: "",
         span: "square"
       },
       {
-        src: "assets/Album3.JPG",
+        src: "assets/Album3.jpg",
         caption: "",
         span: "wide"
       }
